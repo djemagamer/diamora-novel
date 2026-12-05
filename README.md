@@ -14,6 +14,6 @@ I hope I can stick with it. I hope I don't lose momentum or eventually back out 
 
 But that's the plan. See you in the next update.
 
-A small note: I fixed the grammar in this message using AI because I don't want anyone to get the wrong idea or misunderstand what I'm trying to say. With my level of grammar, even AI might struggle to get the full picture of the story.
+A small note: I fixed the grammar in this message using AI (just this message). because I don't want anyone to get the wrong idea or misunderstand what in this message. With my level of grammar, even AI might struggle to get the full picture of the story.
 
-I might honestly be the only one who understands it sometimes.
+I might be the only one who understands..
